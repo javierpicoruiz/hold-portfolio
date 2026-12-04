@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:34:07.651Z",
+  "updatedAt": "2026-12-04T22:42:52.427Z",
   "fx": {
     "gbpUsd": 1.2949,
     "usdGbp": 0.77226,
@@ -7,65 +7,65 @@
   },
   "quotes": {
     "TSM": {
-      "priceGbp": 276.353386,
-      "prevCloseGbp": 290.408526,
-      "dayPct": -4.8398,
+      "priceGbp": 274.577187,
+      "prevCloseGbp": 276.832188,
+      "dayPct": -0.8146,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-04T15:33:00.000Z",
+      "marketAsOf": "2026-12-04T22:42:00.000Z",
       "symbol": "TSM",
       "nativeCurrency": "USD"
     },
     "TXN": {
-      "priceGbp": 218.63642,
-      "prevCloseGbp": 227.531083,
-      "dayPct": -3.9092,
+      "priceGbp": 216.232914,
+      "prevCloseGbp": 217.846938,
+      "dayPct": -0.7409,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-04T15:33:00.000Z",
+      "marketAsOf": "2026-12-04T22:42:00.000Z",
       "symbol": "TXN",
       "nativeCurrency": "USD"
     },
     "GSK": {
-      "priceGbp": 20.15,
+      "priceGbp": 20.07,
       "prevCloseGbp": 19.8,
-      "dayPct": 1.7677,
+      "dayPct": 1.3636,
       "source": "Financial Times market data",
       "marketAsOf": "2026-12-04T00:00:00.000Z",
       "symbol": "GSK.L",
       "nativeCurrency": "GBp"
     },
     "QCOM": {
-      "priceGbp": 126.836049,
-      "prevCloseGbp": 130.535176,
-      "dayPct": -2.8338,
+      "priceGbp": 124.720056,
+      "prevCloseGbp": 125.067573,
+      "dayPct": -0.2779,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-04T15:33:00.000Z",
+      "marketAsOf": "2026-12-04T22:42:00.000Z",
       "symbol": "QCOM",
       "nativeCurrency": "USD"
     },
     "SNPS": {
-      "priceGbp": 316.773496,
-      "prevCloseGbp": 328.94432,
-      "dayPct": -3.7,
+      "priceGbp": 313.923855,
+      "prevCloseGbp": 313.808016,
+      "dayPct": 0.0369,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-04T15:33:00.000Z",
+      "marketAsOf": "2026-12-04T22:42:00.000Z",
       "symbol": "SNPS",
       "nativeCurrency": "USD"
     },
     "AVGO": {
-      "priceGbp": 242.05344,
-      "prevCloseGbp": 265.719361,
-      "dayPct": -8.9064,
+      "priceGbp": 244.420419,
+      "prevCloseGbp": 244.737045,
+      "dayPct": -0.1294,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-04T15:34:00.000Z",
+      "marketAsOf": "2026-12-04T22:42:00.000Z",
       "symbol": "AVGO",
       "nativeCurrency": "USD"
     },
     "CCJ": {
-      "priceGbp": 51.162252,
-      "prevCloseGbp": 52.567766,
-      "dayPct": -2.6737,
+      "priceGbp": 50.907406,
+      "prevCloseGbp": 51.000077,
+      "dayPct": -0.1817,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-04T15:34:00.000Z",
+      "marketAsOf": "2026-12-04T22:42:00.000Z",
       "symbol": "CCJ",
       "nativeCurrency": "USD"
     },
@@ -3781,7 +3781,7 @@
       },
       {
         "t": 1796342400,
-        "priceGbp": 20.15
+        "priceGbp": 20.07
       }
     ],
     "QCOM": [
