@@ -1,71 +1,71 @@
 {
-  "updatedAt": "2026-12-11T00:18:18.992Z",
+  "updatedAt": "2026-12-11T15:25:30.333Z",
   "fx": {
-    "gbpUsd": 1.3013,
-    "usdGbp": 0.768462,
+    "gbpUsd": 1.2957,
+    "usdGbp": 0.771784,
     "source": "Frankfurter (ECB reference rates)"
   },
   "quotes": {
     "TSM": {
-      "priceGbp": 248.128794,
-      "prevCloseGbp": 249.190118,
-      "dayPct": -0.4259,
+      "priceGbp": 251.46253,
+      "prevCloseGbp": 250.258548,
+      "dayPct": 0.4811,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-11T00:17:00.000Z",
+      "marketAsOf": "2026-12-11T15:25:00.000Z",
       "symbol": "TSM",
       "nativeCurrency": "USD"
     },
     "TXN": {
-      "priceGbp": 205.571352,
-      "prevCloseGbp": 207.223546,
-      "dayPct": -0.7973,
+      "priceGbp": 210.542564,
+      "prevCloseGbp": 208.219495,
+      "dayPct": 1.1157,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-11T00:18:00.000Z",
+      "marketAsOf": "2026-12-11T15:25:00.000Z",
       "symbol": "TXN",
       "nativeCurrency": "USD"
     },
     "GSK": {
-      "priceGbp": 19.66,
-      "prevCloseGbp": 19.97,
-      "dayPct": -1.5523,
+      "priceGbp": 19.675,
+      "prevCloseGbp": 19.66,
+      "dayPct": 0.0763,
       "source": "Financial Times market data",
-      "marketAsOf": "2026-12-10T00:00:00.000Z",
+      "marketAsOf": "2026-12-11T00:00:00.000Z",
       "symbol": "GSK.L",
       "nativeCurrency": "GBp"
     },
     "QCOM": {
-      "priceGbp": 116.837009,
-      "prevCloseGbp": 116.756321,
-      "dayPct": 0.0691,
+      "priceGbp": 118.769777,
+      "prevCloseGbp": 117.280235,
+      "dayPct": 1.2701,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-11T00:18:00.000Z",
+      "marketAsOf": "2026-12-11T15:25:00.000Z",
       "symbol": "QCOM",
       "nativeCurrency": "USD"
     },
     "SNPS": {
-      "priceGbp": 337.646968,
-      "prevCloseGbp": 339.814032,
-      "dayPct": -0.6377,
+      "priceGbp": 338.728101,
+      "prevCloseGbp": 341.413908,
+      "dayPct": -0.7867,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-11T00:18:00.000Z",
+      "marketAsOf": "2026-12-11T15:25:00.000Z",
       "symbol": "SNPS",
       "nativeCurrency": "USD"
     },
     "AVGO": {
-      "priceGbp": 244.459233,
-      "prevCloseGbp": 247.629294,
-      "dayPct": -1.2802,
+      "priceGbp": 260.218029,
+      "prevCloseGbp": 249.023694,
+      "dayPct": 4.4953,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-11T00:18:00.000Z",
+      "marketAsOf": "2026-12-11T15:25:00.000Z",
       "symbol": "AVGO",
       "nativeCurrency": "USD"
     },
     "CCJ": {
-      "priceGbp": 47.675402,
-      "prevCloseGbp": 48.132637,
-      "dayPct": -0.9499,
+      "priceGbp": 49.100872,
+      "prevCloseGbp": 48.313653,
+      "dayPct": 1.6294,
       "source": "Nasdaq market data",
-      "marketAsOf": "2026-12-11T00:18:00.000Z",
+      "marketAsOf": "2026-12-11T15:25:00.000Z",
       "symbol": "CCJ",
       "nativeCurrency": "USD"
     },
@@ -1322,6 +1322,10 @@
       {
         "t": 1796850000,
         "priceGbp": 261.692343
+      },
+      {
+        "t": 1796936400,
+        "priceGbp": 249.181588
       }
     ],
     "TXN": [
@@ -2568,6 +2572,10 @@
       {
         "t": 1796850000,
         "priceGbp": 218.07312
+      },
+      {
+        "t": 1796936400,
+        "priceGbp": 207.323446
       }
     ],
     "GSK": [
@@ -3830,6 +3838,10 @@
       {
         "t": 1796860800,
         "priceGbp": 19.66
+      },
+      {
+        "t": 1796947200,
+        "priceGbp": 19.675
       }
     ],
     "QCOM": [
@@ -5076,6 +5088,10 @@
       {
         "t": 1796850000,
         "priceGbp": 123.377022
+      },
+      {
+        "t": 1796936400,
+        "priceGbp": 116.775532
       }
     ],
     "SNPS": [
@@ -6322,6 +6338,10 @@
       {
         "t": 1796850000,
         "priceGbp": 350.525025
+      },
+      {
+        "t": 1796936400,
+        "priceGbp": 339.944671
       }
     ],
     "AVGO": [
@@ -7568,6 +7588,10 @@
       {
         "t": 1796850000,
         "priceGbp": 242.484862
+      },
+      {
+        "t": 1796936400,
+        "priceGbp": 247.952048
       }
     ],
     "CCJ": [
@@ -8814,6 +8838,10 @@
       {
         "t": 1796850000,
         "priceGbp": 50.51736
+      },
+      {
+        "t": 1796936400,
+        "priceGbp": 48.10574
       }
     ],
     "MYKAAN": [
