@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:52:20.185Z",
+  "updatedAt": "2026-12-17T20:08:02.134Z",
   "fx": {
     "gbpUsd": 1.2774,
     "usdGbp": 0.78284,
@@ -25,9 +25,9 @@
       "nativeCurrency": "USD"
     },
     "GSK": {
-      "priceGbp": 18.7514,
+      "priceGbp": 18.815,
       "prevCloseGbp": 18.875,
-      "dayPct": -0.6548,
+      "dayPct": -0.3179,
       "source": "Financial Times market data",
       "marketAsOf": "2026-12-17T00:00:00.000Z",
       "symbol": "GSK.L",
@@ -3889,7 +3889,7 @@
       },
       {
         "t": 1797465600,
-        "priceGbp": 18.7514
+        "priceGbp": 18.815
       }
     ],
     "QCOM": [
