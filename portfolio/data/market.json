@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T04:57:04.232Z",
+  "updatedAt": "2026-12-28T13:58:50.442Z",
   "fx": {
     "gbpUsd": 1.2775,
     "usdGbp": 0.782779,
-    "source": "Frankfurter (ECB reference rates) (cached)"
+    "source": "Frankfurter (ECB reference rates) (cached) (cached)"
   },
   "quotes": {
     "TSM": {
